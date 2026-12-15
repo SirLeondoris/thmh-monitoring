@@ -1,0 +1,4 @@
+.env
+state.txt
+monitor.log
+__pycache__/
